@@ -1,0 +1,41 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "倫敦皇家內科醫師學院1822年資格及會員名錄 / A Catalogue of the Fellows, Candidates, and Licentiates of the Royal College of Physicians, London (1822) — Wellcome Collection, London",
+  "version": "0.2.0",
+  "message": "Cite the fixed version and source canvas or line identifier.",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "abstract": "A Catalogue of the Fellows, Candidates, and Licentiates of the Royal College of Physicians, London, printed by G. Woodfall for the College and dated 1 October 1822, is held at Wellcome Collection (EPH++73:9). The three-column broadside groups physicians and candidates by printed membership or licensing category, with names, professional titles and historical locations. It also lists the commissioners appointed under the historical Act for Regulating Mad-Houses, museum curators and censors. It supports research into British medical history, professional licensing, medical networks, historical geography and the administration of psychiatric institutions.\n\nThe complete 5922 × 8102 institutional raster is transcribed into source-linked JSON, diplomatic and search-reading TXT, TEI P5, annotation TSV, citation metadata and documentation. The five printed classes contain 356 roster entries, not a claim of 356 unique people; headings, historical abbreviations, spelling, addresses, typography, continued lines and uncertain marks are retained. Independent AI-assisted image readings were sealed and then adjudicated against the source. No full human double collation, expert review or accuracy measurement has been performed.",
+  "keywords": [
+    "醫學史",
+    "History of Medicine",
+    "英國醫學史",
+    "British Medical History",
+    "醫師名錄",
+    "Medical Directories",
+    "醫療資格",
+    "Medical Licensing",
+    "醫學學會",
+    "Medical Societies",
+    "醫療專業史",
+    "Medical Profession",
+    "精神醫學史",
+    "History of Psychiatry",
+    "歷史地理",
+    "Historical Geography",
+    "倫敦",
+    "London",
+    "十九世紀",
+    "Nineteenth Century",
+    "數位人文",
+    "Digital Humanities"
+  ],
+  "doi": "10.5281/zenodo.25132768",
+  "url": "https://doi.org/10.5281/zenodo.25132768"
+}
